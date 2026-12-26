@@ -1,6 +1,6 @@
 # Serving an experience
 
-When a checkpoint beats your baseline on held-out cases, Spine can serve it behind the decision API and an OpenAI-compatible chat endpoint. By default, `auto_serve` is enabled, so a new winning checkpoint goes live automatically. You can also turn serving on and off at any time without archiving the experience.
+When a new version beats your current method on cases it has never seen, Spine can put it live behind the API and an OpenAI-compatible chat endpoint. By default, `auto_serve` is enabled, so a new winning version goes live automatically. You can also turn serving on and off at any time without archiving the experience.
 
 > **Where this stands.** Live serving is enabled gradually across organizations. The commands, SDK methods, and HTTP routes on this page are part of the current `spine` release.
 

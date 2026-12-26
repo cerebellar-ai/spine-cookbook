@@ -2,7 +2,7 @@
 # Build it here with:  pip install -r requirements-docs.txt && mkdocs serve
 site_name: Spine Cookbook
 site_url: https://cookbook.cerebellar.si/
-site_description: Guides and examples for Training Spine by Cerebellar, end-to-end RL infrastructure. The CLI, the Python SDK, the MCP server and policy serving.
+site_description: Guides and examples for Training Spine by Cerebellar. The CLI, the Python SDK, the MCP server and live answers.
 site_author: Cerebellar Superintelligence
 copyright: "&copy; 2026 Cerebellar Superintelligence"
 repo_url: https://github.com/cerebellar-ai/spine-cookbook

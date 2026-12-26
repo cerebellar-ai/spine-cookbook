@@ -1,21 +1,21 @@
 # Spine Cookbook
 
-Guides and examples for `spine` `0.14.2` and the Training Spine API by [Cerebellar Superintelligence](https://cerebellar.si). Training Spine is end-to-end RL infrastructure: connect a task, dataset or custom simulator, and it compiles a verifiable environment, trains against it with deterministic grading, and promotes only checkpoints that beat your baseline. You reach it through the `spine` CLI, its full-screen terminal interface, the stdio MCP server or the Python SDK, all developed in [cerebellar-ai/spine](https://github.com/cerebellar-ai/spine).
+Guides and examples for `spine` `0.14.2` and the Training Spine API by [Cerebellar Superintelligence](https://cerebellar.si). Training Spine trains your own model on your own task: describe the goal, bring your data or a simulator, and keep the version that beats the method you use today. You reach it through the `spine` CLI, its full-screen terminal interface, the stdio MCP server or the Python SDK, all developed in [cerebellar-ai/spine](https://github.com/cerebellar-ai/spine).
 
-![Spine's terminal interface: the workspace, a learning curve that rises above the baseline on Lean 4 multi-step proof planning, live policy decisions, and token usage.](assets/interface/spine-showcase.gif)
+![Spine's terminal interface: the workspace, a learning curve that rises above the current method, live answers, and token usage.](assets/interface/spine-showcase.gif)
 
 !!! note "Where things stand"
 
-    Background training and policy serving are enabled gradually across organizations. Every account can manage API keys, inspect prepaid balances, review usage and organize projects. The [serving guide](serving.md) covers decisions, grounded explanations and outcome logging.
+    Background training and live answers are enabled gradually across organizations. Every account can manage API keys, inspect prepaid balances, review usage and organize projects. The [serving guide](serving.md) covers answers, explanations and reporting outcomes.
 
 ## Start here
 
 | Guide | What it covers |
 | --- | --- |
 | [Quickstart](quickstart.md) | Install `spine`, sign in, and make your first request in about two minutes. |
-| [Command-line tool](cli.md) | Every `spine` command, the terminal interface with live training telemetry, trace imports, `spine mcp` and exit codes. |
+| [Command-line tool](cli.md) | Every `spine` command, the terminal interface with live learning curves, trace imports, `spine mcp` and exit codes. |
 | [Python SDK](sdk.md) | `spine.Client`, projects, experiences, imports, live answers, credentials, and errors. |
-| [Serving an experience](serving.md) | Promote a verified checkpoint to serving, query policy decisions, request grounded explanations and log outcomes. |
+| [Serving an experience](serving.md) | Put the winning version live, get answers, ask for explanations and report outcomes. |
 | [Examples](examples.md) | Short Python programs you can run after the quickstart. |
 
 ## In one minute

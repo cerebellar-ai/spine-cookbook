@@ -53,7 +53,7 @@ spine [-f table|json] <command>
 
 Running `spine` with no arguments in a terminal opens the full-screen interface.
 
-![Spine's terminal interface: the workspace, a learning curve that rises above the baseline on Lean 4 multi-step proof planning, live policy decisions, and token usage.](assets/interface/spine.gif)
+![Spine's terminal interface: the workspace, a learning curve that rises above the current method, live answers, and token usage.](assets/interface/spine.gif)
 
 - **Signing in.** The first time, `spine` shows the Terms of Use and Privacy Policy and continues once you accept them. When no key is stored, `spine` opens on a sign-in screen. *Sign in with Cerebellar* opens the console page that creates a key for your machine. *Paste an API key* accepts an existing key, verifies it, and stores it in the same way as `spine auth login`. Press Escape to continue signed out.
 - **Workspace overview.** A grid of figures shows your projects and experiences, how many are live, learning, or waiting for your input, and the tokens used today and over the last 7 days. The latest activity is below it.
@@ -113,7 +113,7 @@ The credentials directory is created with mode `700` and the file with mode `600
 
 ## Projects and experiences
 
-A **project** holds durable context for one domain: rules, terminology and constraints. An **experience** belongs to a project and pairs one task with its environment and deterministic grader. It starts training immediately by default, absorbs updates and files mid-run, and promotes checkpoints that beat your baseline to serving.
+A **project** holds durable context for one domain: rules, terminology and constraints. An **experience** belongs to a project and is one task to get better at. It starts learning immediately by default, takes updates and files on the way, and can go live once it beats your current method.
 
 ```sh
 spine project create "Logistics" \
