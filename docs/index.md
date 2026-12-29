@@ -1,6 +1,6 @@
 # Spine Cookbook
 
-Guides and examples for `spine` `0.14.3` and the Training Spine API by [Cerebellar Superintelligence](https://cerebellar.si). Training Spine trains your own model on your own task: describe the goal, bring your data or a simulator, and keep the version that beats the method you use today. You reach it through the `spine` CLI, its full-screen terminal interface, the stdio MCP server or the Python SDK, all developed in [cerebellar-ai/spine](https://github.com/cerebellar-ai/spine).
+Guides and examples for `spine` `0.14.4` and the Training Spine API by [Cerebellar Superintelligence](https://cerebellar.si). Training Spine trains your own model on your own task: describe the goal, bring your data or a simulator, and keep the version that beats the method you use today. You reach it through the `spine` CLI, its full-screen terminal interface, the stdio MCP server or the Python SDK, all developed in [cerebellar-ai/spine](https://github.com/cerebellar-ai/spine).
 
 ![Spine's terminal interface: the workspace, a learning curve that rises above the current method, live answers, and token usage.](assets/interface/spine-showcase.gif)
 
