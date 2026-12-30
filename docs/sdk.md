@@ -6,8 +6,6 @@ pip install "git+https://github.com/cerebellar-ai/spine.git#subdirectory=sdk"
 
 The package name is `cerebellar-spine`, and you import it as `spine`. It requires Python 3.9 or newer, installs zero third-party dependencies, and is not published on PyPI yet.
 
-Up to 0.13.5 the package was called `mythein-spine`. If you have that one, remove it first with `pip uninstall mythein-spine`, and write the new name in your requirements files.
-
 ## Create a client
 
 ```python
